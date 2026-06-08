@@ -7,8 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		42127A852FC8FEBC00E979B4 /* QuantumSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 42127A832FC8FE8900E979B4 /* QuantumSDK.xcframework */; };
-		42127A862FC8FEBC00E979B4 /* QuantumSDK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 42127A832FC8FE8900E979B4 /* QuantumSDK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		42753DF22FD6D32B00F5A6AD /* QuantumSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 42753DF02FD6D32000F5A6AD /* QuantumSDK.xcframework */; };
+		42753DF32FD6D32B00F5A6AD /* QuantumSDK.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 42753DF02FD6D32000F5A6AD /* QuantumSDK.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		42E08F192FC0F18800E9C583 /* CoreBluetooth.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 42E08F182FC0F18800E9C583 /* CoreBluetooth.framework */; };
 /* End PBXBuildFile section */
 
@@ -19,7 +19,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				42127A862FC8FEBC00E979B4 /* QuantumSDK.xcframework in Embed Frameworks */,
+				42753DF32FD6D32B00F5A6AD /* QuantumSDK.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -27,7 +27,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		42127A832FC8FE8900E979B4 /* QuantumSDK.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:3T7334Z492:Infinite Peripherals"; lastKnownFileType = wrapper.xcframework; path = QuantumSDK.xcframework; sourceTree = "<group>"; };
+		42753DF02FD6D32000F5A6AD /* QuantumSDK.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:3T7334Z492:Infinite Peripherals"; lastKnownFileType = wrapper.xcframework; path = QuantumSDK.xcframework; sourceTree = "<group>"; };
 		42E08EDB2FC0EAFD00E9C583 /* QuantumDeviceDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuantumDeviceDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		42E08F182FC0F18800E9C583 /* CoreBluetooth.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreBluetooth.framework; path = System/Library/Frameworks/CoreBluetooth.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
@@ -58,7 +58,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				42127A852FC8FEBC00E979B4 /* QuantumSDK.xcframework in Frameworks */,
+				42753DF22FD6D32B00F5A6AD /* QuantumSDK.xcframework in Frameworks */,
 				42E08F192FC0F18800E9C583 /* CoreBluetooth.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -86,7 +86,7 @@
 		42E08EE92FC0EB8A00E9C583 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				42127A832FC8FE8900E979B4 /* QuantumSDK.xcframework */,
+				42753DF02FD6D32000F5A6AD /* QuantumSDK.xcframework */,
 				42E08F182FC0F18800E9C583 /* CoreBluetooth.framework */,
 			);
 			name = Frameworks;

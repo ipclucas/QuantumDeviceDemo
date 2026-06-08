@@ -19,7 +19,12 @@ struct ContentView: View {
 
                 Divider()
 
-                if !manager.discoveredDevices.isEmpty {
+                if let info = manager.deviceInfo {
+                    deviceInfoSection(info)
+                    Divider()
+                }
+
+                if !manager.discoveredDevices.isEmpty && manager.connectionState != .connected {
                     deviceListSection
                     Divider()
                 }
@@ -28,7 +33,7 @@ struct ContentView: View {
 
                 Divider()
 
-                actionButtons
+                controlsSection
                     .padding()
             }
             .navigationTitle("Quantum Device Demo")
@@ -45,8 +50,16 @@ struct ContentView: View {
                 .frame(width: 12, height: 12)
 
             VStack(alignment: .leading, spacing: 2) {
-                Text(manager.connectionState.label)
-                    .font(.subheadline.weight(.semibold))
+                HStack(spacing: 6) {
+                    Text(manager.connectionState.label)
+                        .font(.subheadline.weight(.semibold))
+                    if manager.connectionState == .connected {
+                        Text("· \(manager.connectedDurationString)")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                            .monospacedDigit()
+                    }
+                }
                 if let name = manager.savedDeviceName,
                    manager.connectionState == .disconnected {
                     Text("Last paired: \(name)")
@@ -74,6 +87,45 @@ struct ContentView: View {
         case .disconnected: .red
         case .connecting:   .orange
         case .connected:    .green
+        }
+    }
+
+    // MARK: - Device Info
+
+    private func deviceInfoSection(_ info: ConnectedDeviceInfo) -> some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Text("DEVICE INFO")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .padding(.horizontal)
+                .padding(.vertical, 8)
+
+            Grid(alignment: .leading, horizontalSpacing: 16, verticalSpacing: 6) {
+                GridRow {
+                    deviceInfoCell(label: "Name", value: info.name)
+                    deviceInfoCell(label: "Connection", value: info.connectionType)
+                }
+                GridRow {
+                    deviceInfoCell(label: "Serial", value: info.serial)
+                    deviceInfoCell(label: "Firmware", value: info.firmware)
+                }
+                GridRow {
+                    deviceInfoCell(label: "Hardware", value: info.hardware)
+                    Color.clear.gridCellUnsizedAxes([.horizontal, .vertical])
+                }
+            }
+            .padding(.horizontal)
+            .padding(.bottom, 10)
+        }
+    }
+
+    private func deviceInfoCell(label: String, value: String) -> some View {
+        VStack(alignment: .leading, spacing: 1) {
+            Text(label)
+                .font(.caption2)
+                .foregroundStyle(.secondary)
+            Text(value)
+                .font(.caption.weight(.medium))
         }
     }
 
@@ -155,40 +207,71 @@ struct ContentView: View {
         .frame(maxHeight: .infinity)
     }
 
-    // MARK: - Buttons
+    // MARK: - Controls
 
-    private var actionButtons: some View {
-        HStack(spacing: 10) {
+    private var controlsSection: some View {
+        VStack(spacing: 10) {
 
-            Button {
-                manager.scan()
-            } label: {
-                Label(manager.isScanning ? "Scanning..." : "Scan", systemImage: "antenna.radiowaves.left.and.right")
-                    .frame(maxWidth: .infinity)
+            // Row 1: scan + reconnect
+            HStack(spacing: 10) {
+                Button {
+                    manager.scan()
+                } label: {
+                    Label(manager.isScanning ? "Scanning..." : "Scan",
+                          systemImage: "antenna.radiowaves.left.and.right")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.bordered)
+                .tint(.blue)
+                .disabled(manager.isScanning)
+
+                Button {
+                    manager.connectToLast()
+                } label: {
+                    Label("Reconnect", systemImage: "arrow.clockwise")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.bordered)
+                .tint(.green)
+                .disabled(manager.isScanning || manager.connectionState == .connected)
             }
-            .buttonStyle(.bordered)
-            .tint(.blue)
-            .disabled(manager.isScanning)
 
-            Button {
-                manager.connectToLast()
-            } label: {
-                Label("Reconnect", systemImage: "arrow.clockwise")
-                    .frame(maxWidth: .infinity)
-            }
-            .buttonStyle(.bordered)
-            .tint(.green)
-            .disabled(manager.isScanning || manager.connectionState == .connected)
+            // Row 2: power controls — only shown when connected
+            if manager.connectionState == .connected {
+                HStack(spacing: 10) {
+                    Button(role: .destructive) {
+                        manager.powerOff()
+                    } label: {
+                        Label("Power Off", systemImage: "power")
+                            .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.bordered)
 
-            Button(role: .destructive) {
-                manager.powerOff()
-            } label: {
-                Label("Power Off", systemImage: "power")
-                    .frame(maxWidth: .infinity)
+                    Button {
+                        manager.powerCycle()
+                    } label: {
+                        Label("Power Cycle", systemImage: "arrow.trianglehead.clockwise")
+                            .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.bordered)
+                    .tint(.orange)
+                }
+                .transition(.opacity.combined(with: .move(edge: .bottom)))
             }
-            .buttonStyle(.bordered)
-            .disabled(manager.connectionState != .connected)
+
+            // Auto-reconnect toggle
+            Toggle(isOn: $manager.autoReconnect) {
+                VStack(alignment: .leading, spacing: 1) {
+                    Text("Auto-Reconnect")
+                        .font(.subheadline)
+                    Text("Reconnects 3s after any disconnect")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            .padding(.top, 2)
         }
+        .animation(.easeInOut(duration: 0.2), value: manager.connectionState)
     }
 }
 

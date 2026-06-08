@@ -50,7 +50,7 @@
 		</data>
 		<key>ios-arm64/QuantumSDK.framework/Info.plist</key>
 		<data>
-		6k0kmBIf+FCycT+q066OT8kYU1g=
+		LMppVncjEmwIfTrs8CldvJUmjdA=
 		</data>
 		<key>ios-arm64/QuantumSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>ios-arm64/QuantumSDK.framework/QuantumSDK</key>
 		<data>
-		h6TnTqWl7SHh/+fBdqbLJtyOQmw=
+		kpdE8LoJpQr17v+wnEu5/Y7Kh34=
 		</data>
 		<key>ios-arm64/QuantumSDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		28uA6j151E5nv6ECdMLRzT11RUo=
+		YQ5zF4xzB6WtotzdSLzYfb7VCf4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/EMVPrivateTags.h</key>
 		<data>
@@ -114,7 +114,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Info.plist</key>
 		<data>
-		94nQqzWIpXs/xz0gGQ1gH0DEBWs=
+		gWRO5/+NPi0pAhkJzEiLk/aYRvg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -126,21 +126,17 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/QuantumSDK</key>
 		<data>
-		p9R3UsABG2un6acyegbSHsv3JrY=
+		LmGvrhoEjWgjrrrNoyr8xW1zlKM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		k8F0PTxhQdW+Dbu4TMkcM42wqyQ=
+		cNfpEACXxEjxbz4AUsvMK4Dm0Ko=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/EMVPrivateTags.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			9EGmauptOCnQlXjJM89hs53rqfg=
-			</data>
 			<key>hash2</key>
 			<data>
 			qRtQ/3pFm7sUp5H2KqXewomFsSxwXANchgA7PGYd6Cs=
@@ -148,10 +144,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/EMVTLV.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			JDxd5hliegrTUg4gtMZP2F6Q8RM=
-			</data>
 			<key>hash2</key>
 			<data>
 			7+qlMXE0r2zupS1HQcfZY4W9d/OZC3cX82lmtsBvo/c=
@@ -159,10 +151,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/EMVTags.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			fOy+cqzNQwKNFVHc+Md4jF/yEM0=
-			</data>
 			<key>hash2</key>
 			<data>
 			au84R4ucI5kAD9kyh+4v3Fiy7fKKmxE8ABpnFfS948s=
@@ -170,10 +158,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/IQCustomDevice.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			wYngpmtMFjKIME/SZ6fn6Vxrhq4=
-			</data>
 			<key>hash2</key>
 			<data>
 			A5iYKtLmaRTnuy5bnD3i/CBl2lwx+5CE88UYbSMK4DU=
@@ -181,10 +165,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/IQDevicePlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			y2IBqyu9l+xyRljqm2CaJa/3SBQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			KwcR7HIXw+5rAz1u+1USggcQ4vWizB+wByL9i6knM18=
@@ -192,10 +172,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/IQExtension.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			88O0MYueqQZfYdCDSNl7FZAyjH0=
-			</data>
 			<key>hash2</key>
 			<data>
 			Qdc6noyX0b30odgWRNU4ZMswzqWjjPZuwtcfMV/pZjM=
@@ -203,10 +179,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/IQLogger.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			18uJVpqC6wl7Segsm2CNepZ9oao=
-			</data>
 			<key>hash2</key>
 			<data>
 			8mlQc/i3iBvtj11vp9zpd8cZ6NSREhF5XvcEfpZj4Xk=
@@ -214,10 +186,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/IQMetrics.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			BL+EOLvn+r14FKVz/U4eqdMNOnY=
-			</data>
 			<key>hash2</key>
 			<data>
 			8snC9oCuGDuFUcaqsFi81mTdLtNfCGegXnrS7PEZlis=
@@ -225,10 +193,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/IQTransactionReceipt.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			JZ2RhJ75Id2GZB0DU1JotJepzgs=
-			</data>
 			<key>hash2</key>
 			<data>
 			4Wl0Is9Y8gyqxrNkZh2Nf+4PigfvrF31oITsb9GECyQ=
@@ -236,10 +200,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/QuantumIQ.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			bo7BPrtgM7Zfk0aV/GmCoBBJ1/c=
-			</data>
 			<key>hash2</key>
 			<data>
 			V67sf9NREBF/nddR8FDkfZiBhBnJJ1qjgDikRVdsrVc=
@@ -247,10 +207,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Headers/QuantumSDK.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			bx/clDFzTY15Ub9Z6VCpoM2lisU=
-			</data>
 			<key>hash2</key>
 			<data>
 			k0XYwy8tN53mqCsD2TdUCUDsldOpApaX64oGJUoQVUY=
@@ -258,21 +214,13 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6k0kmBIf+FCycT+q066OT8kYU1g=
-			</data>
 			<key>hash2</key>
 			<data>
-			f6BinPSClemUtpiKP7JDlaWEK3QveQmNXI9KPD1ynwk=
+			0n8XzbWA9cIvj8FLB+2XuuCNcKhjGHHAThUC1mU4GUU=
 			</data>
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Qx2/6CFAFdFeKVEBn3JOE8ziLOk=
-			</data>
 			<key>hash2</key>
 			<data>
 			sCVUWiZCfRAP65GgjhWFMNj28z9vxnIbJ2PFwh1XaB0=
@@ -280,10 +228,6 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6nFErOSbEYgZnP4VRWmCwfwXPPo=
-			</data>
 			<key>hash2</key>
 			<data>
 			/+XQiI98QwoAAHef5FSYt+0KZNR9wLshQTB0p5WDDYM=
@@ -291,32 +235,20 @@
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/QuantumSDK</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			h6TnTqWl7SHh/+fBdqbLJtyOQmw=
-			</data>
 			<key>hash2</key>
 			<data>
-			aOzTJ7+8vw4D896TX0zHg+hKmKPFCtl16ILqgkkUqr0=
+			cUT/MJE1FVop7lsgeA0VQa2pGZLLUsEpBnqVo58Pjys=
 			</data>
 		</dict>
 		<key>ios-arm64/QuantumSDK.framework/_CodeSignature/CodeResources</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			28uA6j151E5nv6ECdMLRzT11RUo=
-			</data>
 			<key>hash2</key>
 			<data>
-			NMGVvb1xeHIVFkG8/LibfQuG4IWVCRZwdfFOdSC1v+8=
+			TEg6+3XWV2IJkGrwn8bgfT7+RL8WLtchXO+F+YQQC6U=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/EMVPrivateTags.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			9EGmauptOCnQlXjJM89hs53rqfg=
-			</data>
 			<key>hash2</key>
 			<data>
 			qRtQ/3pFm7sUp5H2KqXewomFsSxwXANchgA7PGYd6Cs=
@@ -324,10 +256,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/EMVTLV.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			JDxd5hliegrTUg4gtMZP2F6Q8RM=
-			</data>
 			<key>hash2</key>
 			<data>
 			7+qlMXE0r2zupS1HQcfZY4W9d/OZC3cX82lmtsBvo/c=
@@ -335,10 +263,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/EMVTags.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			fOy+cqzNQwKNFVHc+Md4jF/yEM0=
-			</data>
 			<key>hash2</key>
 			<data>
 			au84R4ucI5kAD9kyh+4v3Fiy7fKKmxE8ABpnFfS948s=
@@ -346,10 +270,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/IQCustomDevice.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			wYngpmtMFjKIME/SZ6fn6Vxrhq4=
-			</data>
 			<key>hash2</key>
 			<data>
 			A5iYKtLmaRTnuy5bnD3i/CBl2lwx+5CE88UYbSMK4DU=
@@ -357,10 +277,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/IQDevicePlugin.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			y2IBqyu9l+xyRljqm2CaJa/3SBQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			KwcR7HIXw+5rAz1u+1USggcQ4vWizB+wByL9i6knM18=
@@ -368,10 +284,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/IQExtension.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			88O0MYueqQZfYdCDSNl7FZAyjH0=
-			</data>
 			<key>hash2</key>
 			<data>
 			Qdc6noyX0b30odgWRNU4ZMswzqWjjPZuwtcfMV/pZjM=
@@ -379,10 +291,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/IQLogger.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			18uJVpqC6wl7Segsm2CNepZ9oao=
-			</data>
 			<key>hash2</key>
 			<data>
 			8mlQc/i3iBvtj11vp9zpd8cZ6NSREhF5XvcEfpZj4Xk=
@@ -390,10 +298,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/IQMetrics.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			BL+EOLvn+r14FKVz/U4eqdMNOnY=
-			</data>
 			<key>hash2</key>
 			<data>
 			8snC9oCuGDuFUcaqsFi81mTdLtNfCGegXnrS7PEZlis=
@@ -401,10 +305,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/IQTransactionReceipt.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			JZ2RhJ75Id2GZB0DU1JotJepzgs=
-			</data>
 			<key>hash2</key>
 			<data>
 			4Wl0Is9Y8gyqxrNkZh2Nf+4PigfvrF31oITsb9GECyQ=
@@ -412,10 +312,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/QuantumIQ.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			bo7BPrtgM7Zfk0aV/GmCoBBJ1/c=
-			</data>
 			<key>hash2</key>
 			<data>
 			V67sf9NREBF/nddR8FDkfZiBhBnJJ1qjgDikRVdsrVc=
@@ -423,10 +319,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Headers/QuantumSDK.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			bx/clDFzTY15Ub9Z6VCpoM2lisU=
-			</data>
 			<key>hash2</key>
 			<data>
 			k0XYwy8tN53mqCsD2TdUCUDsldOpApaX64oGJUoQVUY=
@@ -434,21 +326,13 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			94nQqzWIpXs/xz0gGQ1gH0DEBWs=
-			</data>
 			<key>hash2</key>
 			<data>
-			KUnYpAQZ+ttuJ3A1lYCUnUmGygj+4zoxVl7eEHpuLpI=
+			/XogkTsMuE2QkYJ2MStoDwc+rBZDPNCb65r08+fDo2I=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Qx2/6CFAFdFeKVEBn3JOE8ziLOk=
-			</data>
 			<key>hash2</key>
 			<data>
 			sCVUWiZCfRAP65GgjhWFMNj28z9vxnIbJ2PFwh1XaB0=
@@ -456,10 +340,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6nFErOSbEYgZnP4VRWmCwfwXPPo=
-			</data>
 			<key>hash2</key>
 			<data>
 			/+XQiI98QwoAAHef5FSYt+0KZNR9wLshQTB0p5WDDYM=
@@ -467,24 +347,16 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/QuantumSDK</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			p9R3UsABG2un6acyegbSHsv3JrY=
-			</data>
 			<key>hash2</key>
 			<data>
-			dbDtR9sdKCi9NF3068fLo/OVdTIyTreaMEriahi+nvs=
+			CihiJwKg5m0xVmEUyNJmO5OyQQwyTo8XX4xuX3xs8uM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/QuantumSDK.framework/_CodeSignature/CodeResources</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			k8F0PTxhQdW+Dbu4TMkcM42wqyQ=
-			</data>
 			<key>hash2</key>
 			<data>
-			SSfyKXJzlhh1h+1IAUwSmC6vRb+K2lt9b0ut96oGips=
+			Gv2DqRZ/9xVUuniLYQHtlywMX/ruYRaP/cerP54JOp0=
 			</data>
 		</dict>
 	</dict>
